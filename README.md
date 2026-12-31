@@ -11,7 +11,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Android-5.0%2B-25D366?style=for-the-badge&logo=android&logoColor=white" alt="Android 5.0 o superior">
-  <img src="https://img.shields.io/badge/Versi%C3%B3n-1.7-008069?style=for-the-badge" alt="Versión 1.7">
+  <img src="https://img.shields.io/badge/Versi%C3%B3n-1.8-008069?style=for-the-badge" alt="Versión 1.8">
   <img src="https://img.shields.io/badge/Anuncios-0-25D366?style=for-the-badge" alt="Sin anuncios">
 </p>
 
@@ -46,17 +46,22 @@ con Chats, Llamadas, Estados, Canales, Comunidades, Multimedia y tu perfil.
 
 > Requiere Android 5.0 (Lollipop) o superior.
 
-## 🚀 Novedades de la versión 1.7
+## 🚀 Novedades de la versión 1.8
 
-- **Teclado arreglado:** el cuadro de mensaje queda encima del teclado al escribir.
-- **Paneles sin teclado:** abrir adjuntos, emojis o stickers ya no abre el teclado solo.
-- **Ventanas emergentes adaptadas:** encuestas, avisos y confirmaciones caben en la pantalla.
-- **Permisos en Ajustes de la app:** puedes activar o revisar Micrófono y Cámara desde la app.
-- **Cámara en los chats:** las fotos y videos desde Adjuntar › Cámara piden el permiso de la app.
-- **Micrófono:** mejor manejo del permiso y reintento para notas de voz.
-- **Avatar de sesión:** usa por defecto la foto de perfil de la cuenta de WhatsApp.
-  En las opciones de la sesión puedes elegir una imagen del teléfono o volver a la foto
-  de la sesión.
+- **Avisos de mensajes nuevos:** interruptor en **Ajustes de la app › Notificaciones**.
+  Muestra una notificación local con el remitente y la vista previa cuando llega un
+  mensaje. Incluye una explicación del consumo de batería y datos antes de activarlo.
+- **Servicio en segundo plano:** mientras los avisos están activados, la app mantiene
+  la sesión abierta con un aviso fijo para vigilar mensajes nuevos.
+- **Canales arreglados:** al entrar a un canal ya se abre a pantalla completa y sin
+  parpadeo.
+- **Notas de voz:** el reproductor flotante de una nota de voz queda por encima de la
+  barra inferior y ya no se esconde detrás.
+
+> Los avisos son locales: no son notificaciones push oficiales de WhatsApp. Funcionan
+> mientras el servicio de vigilancia sigue activo y consumen más batería y datos,
+> sobre todo con la pantalla apagada. Dejan de llegar si cierras la app desde Recientes
+> o si Android detiene el servicio.
 
 ## 🔐 Permisos
 
@@ -66,6 +71,8 @@ con Chats, Llamadas, Estados, Canales, Comunidades, Multimedia y tu perfil.
 | Micrófono | Grabar notas de voz. Se pide al usarlo. |
 | Cámara | Tomar fotos y videos desde el chat. Se pide al usarlo. |
 | Audio (MODIFY_AUDIO_SETTINGS) | Audio de WebView para notas de voz. |
+| Notificaciones (Android 13+) | Mostrar avisos de mensajes nuevos. Solo se pide al activarlos. |
+| Servicio en primer plano | Mantener la vigilancia de mensajes en segundo plano mientras los avisos están activados. |
 | Almacenamiento (Android 9 o menos) | Guardar archivos descargados en Descargas. |
 
 Micrófono y cámara se pueden activar o revisar en **Ajustes de la app › Permisos**.
@@ -79,7 +86,8 @@ una donación voluntaria:
 
 ## 📝 Notas
 
-- No tiene notificaciones del sistema; los mensajes se actualizan mientras la app está abierta.
+- Los avisos de mensajes son locales y opcionales (Ajustes › Notificaciones). No son
+  notificaciones push oficiales de WhatsApp y no hay avisos con la app cerrada.
 - Para actualizar, instala el APK nuevo encima del actual: **no se pierden las sesiones**.
 - La app avisa al abrir si hay una versión nueva. También puedes revisar en
   **Ajustes de la app › Buscar actualización**.
