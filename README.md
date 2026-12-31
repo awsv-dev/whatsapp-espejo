@@ -1,25 +1,89 @@
-# WhatsApp Espejo
+<p align="center">
+  <img src="logo/whatsapp-espejo-vista_previa.jpeg" alt="WhatsApp Espejo: 100% gratis, sin anuncios" width="100%">
+</p>
 
-Espejo de WhatsApp Web para Android, de uso personal y sin anuncios. No es una app oficial de WhatsApp ni esta afiliada a WhatsApp LLC ni a Meta.
+<h1 align="center">WhatsApp Espejo</h1>
 
-## Descargar
+<p align="center">
+  <b>WhatsApp Web con aspecto de app móvil en Android.</b><br>
+  Gratis, sin anuncios, sin rastreadores y de uso personal.
+</p>
 
-Descarga el APK mas reciente desde [Releases](https://github.com/awsv-dev/whatsapp-espejo/releases/latest).
+<p align="center">
+  <img src="https://img.shields.io/badge/Android-5.0%2B-25D366?style=for-the-badge&logo=android&logoColor=white" alt="Android 5.0 o superior">
+  <img src="https://img.shields.io/badge/Versi%C3%B3n-1.7-008069?style=for-the-badge" alt="Versión 1.7">
+  <img src="https://img.shields.io/badge/Anuncios-0-25D366?style=for-the-badge" alt="Sin anuncios">
+</p>
 
-## Instalar
+<p align="center">
+  <a href="https://github.com/awsv-dev/whatsapp-espejo/releases/latest">
+    <img src="https://img.shields.io/badge/Descargar%20APK-Releases-25D366?style=for-the-badge&logo=github&logoColor=white" alt="Descargar APK">
+  </a>
+</p>
 
-1. Copia el APK al telefono o descargalo desde el enlace de arriba.
-2. Abrelo y permite "instalar apps desconocidas" cuando Android lo pida. Si Play Protect avisa, toca "Instalar de todos modos".
-3. Escanea el codigo QR de WhatsApp para vincular la cuenta.
+---
 
-## Actualizaciones
+## ✨ Qué es
 
-- La app avisa al abrir si hay una version nueva publicada aqui.
-- Instala el APK nuevo encima del actual: no se pierden las sesiones.
-- Tambien puedes comprobarlo a mano en Ajustes de la app > Buscar actualizacion.
+WhatsApp Espejo abre WhatsApp Web en una app Android con diseño de teléfono:
+lista de chats a pantalla completa, conversaciones con botón atrás y barra inferior
+con Chats, Llamadas, Estados, Canales, Comunidades, Multimedia y tu perfil.
 
-## Notas
+- **100% gratis y sin anuncios.** No hay SDKs de publicidad ni analítica.
+- **Sin rastreadores ni servidor propio.** Tus datos quedan solo en tu teléfono.
+- **Varias sesiones.** Cada cuenta usa un perfil aislado de WebView.
+- **Tema claro, oscuro o automático.**
+- **Actualizaciones dentro de la app.**
 
-- Requiere Android 5.0 o superior.
-- No tiene notificaciones del sistema; los mensajes solo se actualizan mientras la app esta abierta.
-- Los datos quedan solo en el telefono. Sin anuncios, sin rastreadores, sin servidor propio.
+## 📦 Descargar e instalar
+
+1. Descarga el APK más reciente desde **[Releases](https://github.com/awsv-dev/whatsapp-espejo/releases/latest)**.
+2. Ábrelo y permite **"instalar apps desconocidas"** cuando Android lo pida.
+   Si Play Protect avisa, toca **"Instalar de todos modos"**.
+3. Abre la app y escanea el **código QR** con WhatsApp:
+   WhatsApp › Ajustes › Dispositivos vinculados › Vincular un dispositivo.
+4. Para tener otra cuenta, toca el avatar de arriba a la derecha › **Nueva sesión**.
+
+> Requiere Android 5.0 (Lollipop) o superior.
+
+## 🚀 Novedades de la versión 1.7
+
+- **Teclado arreglado:** el cuadro de mensaje queda encima del teclado al escribir.
+- **Paneles sin teclado:** abrir adjuntos, emojis o stickers ya no abre el teclado solo.
+- **Ventanas emergentes adaptadas:** encuestas, avisos y confirmaciones caben en la pantalla.
+- **Permisos en Ajustes de la app:** puedes activar o revisar Micrófono y Cámara desde la app.
+- **Cámara en los chats:** las fotos y videos desde Adjuntar › Cámara piden el permiso de la app.
+- **Micrófono:** mejor manejo del permiso y reintento para notas de voz.
+- **Avatar de sesión:** usa por defecto la foto de perfil de la cuenta de WhatsApp.
+  En las opciones de la sesión puedes elegir una imagen del teléfono o volver a la foto
+  de la sesión.
+
+## 🔐 Permisos
+
+| Permiso | Para qué se usa |
+|---|---|
+| Internet y estado de red | Cargar WhatsApp Web y avisar de actualizaciones. |
+| Micrófono | Grabar notas de voz. Se pide al usarlo. |
+| Cámara | Tomar fotos y videos desde el chat. Se pide al usarlo. |
+| Audio (MODIFY_AUDIO_SETTINGS) | Audio de WebView para notas de voz. |
+| Almacenamiento (Android 9 o menos) | Guardar archivos descargados en Descargas. |
+
+Micrófono y cámara se pueden activar o revisar en **Ajustes de la app › Permisos**.
+
+## ❤️ Apoyar el proyecto
+
+WhatsApp Espejo es gratuito y sin anuncios. Si te resulta útil, puedes apoyarlo con
+una donación voluntaria:
+
+[![Donar con PayPal](https://img.shields.io/badge/Donar-PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://www.paypal.com/donate/?hosted_button_id=8A7HCU8H5ZXYE)
+
+## 📝 Notas
+
+- No tiene notificaciones del sistema; los mensajes se actualizan mientras la app está abierta.
+- Para actualizar, instala el APK nuevo encima del actual: **no se pierden las sesiones**.
+- La app avisa al abrir si hay una versión nueva. También puedes revisar en
+  **Ajustes de la app › Buscar actualización**.
+- **No es una app oficial de WhatsApp.** No está afiliada a WhatsApp LLC ni a Meta.
+  WhatsApp es una marca de sus respectivos dueños. Uso personal.
+- En este repositorio solo se publican el APK y esta página de descarga; el código
+  fuente no se distribuye.
