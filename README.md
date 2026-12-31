@@ -11,7 +11,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Android-5.0%2B-25D366?style=for-the-badge&logo=android&logoColor=white" alt="Android 5.0 o superior">
-  <img src="https://img.shields.io/badge/Versi%C3%B3n-1.8-008069?style=for-the-badge" alt="Versión 1.8">
+  <img src="https://img.shields.io/badge/Versi%C3%B3n-1.9-008069?style=for-the-badge" alt="Versión 1.9">
   <img src="https://img.shields.io/badge/Anuncios-0-25D366?style=for-the-badge" alt="Sin anuncios">
 </p>
 
@@ -46,22 +46,20 @@ con Chats, Llamadas, Estados, Canales, Comunidades, Multimedia y tu perfil.
 
 > Requiere Android 5.0 (Lollipop) o superior.
 
-## 🚀 Novedades de la versión 1.8
+## 🚀 Novedades de la versión 1.9
 
-- **Avisos de mensajes nuevos:** interruptor en **Ajustes de la app › Notificaciones**.
-  Muestra una notificación local con el remitente y la vista previa cuando llega un
-  mensaje. Incluye una explicación del consumo de batería y datos antes de activarlo.
-- **Servicio en segundo plano:** mientras los avisos están activados, la app mantiene
-  la sesión abierta con un aviso fijo para vigilar mensajes nuevos.
-- **Canales arreglados:** al entrar a un canal ya se abre a pantalla completa y sin
-  parpadeo.
-- **Notas de voz:** el reproductor flotante de una nota de voz queda por encima de la
-  barra inferior y ya no se esconde detrás.
+- **Márgenes de los chats arreglados:** en el teléfono los mensajes aprovechan todo
+  el ancho con márgenes pequeños, la cabecera deja ver el nombre completo y las notas
+  de voz ya no se salen por los lados. Se adapta a distintas resoluciones (probado en
+  320, 360, 384 y 448 dp).
+- **Estados arreglado:** el último elemento de la lista de Estados ("Ocultos / MOSTRAR")
+  ya no queda detrás de la barra inferior.
+- Incluye los avisos locales de mensajes nuevos, los canales a pantalla completa y el
+  reproductor de notas de voz por encima de la barra de la versión 1.8.
 
-> Los avisos son locales: no son notificaciones push oficiales de WhatsApp. Funcionan
-> mientras el servicio de vigilancia sigue activo y consumen más batería y datos,
-> sobre todo con la pantalla apagada. Dejan de llegar si cierras la app desde Recientes
-> o si Android detiene el servicio.
+> Los avisos de mensajes son locales y opcionales (**Ajustes › Notificaciones**). No son
+> notificaciones push oficiales de WhatsApp y consumen más batería y datos cuando están
+> activados.
 
 ## 🔐 Permisos
 
