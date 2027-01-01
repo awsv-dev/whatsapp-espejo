@@ -21,7 +21,9 @@ de WhatsApp (Chats, Llamadas, Estados, Canales, Comunidades, Multimedia y Tu per
   cambiarlo por una imagen del teléfono o volver a la foto de la sesión.
 - **Teclado y paneles.** El cuadro de mensaje queda encima del teclado. Abrir los
   adjuntos, emojis o stickers no abre el teclado solo. Las ventanas emergentes
-  (encuestas, avisos, confirmaciones) se ajustan al ancho de la pantalla.
+  (encuestas, avisos, confirmaciones) se ajustan al ancho de la pantalla. La opción
+  **Cámara** de los adjuntos abre la vista de cámara de WhatsApp Web a pantalla
+  completa, con vista previa, botón para tomar la foto y editor antes de enviar.
 - **Avisos de mensajes (opcional).** En Ajustes de la app hay un interruptor para
   activar/desactivar avisos locales de mensajes nuevos, con explicación del consumo de
   batería y datos. Requiere Android 13+ permiso de notificaciones. No son notificaciones
@@ -39,7 +41,7 @@ de WhatsApp (Chats, Llamadas, Estados, Canales, Comunidades, Multimedia y Tu per
   en lugar de "WhatsApp". En cuentas de negocio, las secciones de anuncios y el perfil
   se ajustan al ancho de la pantalla.
 
-APK listo para instalar: `dist/WhatsAppEspejo-1.10.apk`.
+APK listo para instalar: `dist/WhatsAppEspejo-1.11.apk`.
 
 ## Uso
 
