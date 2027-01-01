@@ -23,7 +23,10 @@ de WhatsApp (Chats, Llamadas, Estados, Canales, Comunidades, Multimedia y Tu per
   adjuntos, emojis o stickers no abre el teclado solo. Las ventanas emergentes
   (encuestas, avisos, confirmaciones) se ajustan al ancho de la pantalla. La opción
   **Cámara** de los adjuntos abre la vista de cámara de WhatsApp Web a pantalla
-  completa, con vista previa, botón para tomar la foto y editor antes de enviar.
+  completa, con vista previa, botón para tomar la foto, botón para cambiar entre la
+  cámara delantera y trasera y botón para grabar video (máximo 60 s). Al terminar la
+  grabación se abre la vista previa de WhatsApp para añadir un comentario y enviar,
+  o descartar y volver al chat.
 - **Avisos de mensajes (opcional).** En Ajustes de la app hay un interruptor para
   activar/desactivar avisos locales de mensajes nuevos, con explicación del consumo de
   batería y datos. Requiere Android 13+ permiso de notificaciones. No son notificaciones
@@ -41,7 +44,7 @@ de WhatsApp (Chats, Llamadas, Estados, Canales, Comunidades, Multimedia y Tu per
   en lugar de "WhatsApp". En cuentas de negocio, las secciones de anuncios y el perfil
   se ajustan al ancho de la pantalla.
 
-APK listo para instalar: `dist/WhatsAppEspejo-1.11.apk`.
+APK listo para instalar: `dist/WhatsAppEspejo-1.12.apk`.
 
 ## Uso
 
