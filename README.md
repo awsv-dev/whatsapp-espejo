@@ -33,6 +33,11 @@ de WhatsApp (Chats, Llamadas, Estados, Canales, Comunidades, Multimedia y Tu per
   push oficiales de WhatsApp.
 - **Canales y notas de voz.** Los canales abren a pantalla completa sin parpadeo y el
   reproductor flotante de notas de voz queda por encima de la barra inferior.
+- **Perfil de contactos y grupos.** Al tocar la cabecera de un chat, la información
+  del contacto o del grupo se abre a pantalla completa y se cierra con la flecha de
+  atrás.
+- **Chats restringidos.** La lista de chats restringidos y sus conversaciones abren
+  normal; al tocar un chat restringido ya no se cierra la lista ni la app.
 - **Márgenes de los chats.** En pantallas de teléfono (hasta 600 px de ancho) los
   mensajes aprovechan todo el ancho con márgenes pequeños, la cabecera deja ver el
   nombre completo y las notas de voz ya no se salen por los lados. Se adapta a
@@ -44,7 +49,7 @@ de WhatsApp (Chats, Llamadas, Estados, Canales, Comunidades, Multimedia y Tu per
   en lugar de "WhatsApp". En cuentas de negocio, las secciones de anuncios y el perfil
   se ajustan al ancho de la pantalla.
 
-APK listo para instalar: `dist/WhatsAppEspejo-1.12.apk`.
+APK listo para instalar: `dist/WhatsAppEspejo-1.13.apk`.
 
 ## Uso
 
